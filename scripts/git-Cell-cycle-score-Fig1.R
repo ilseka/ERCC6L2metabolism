@@ -1,6 +1,6 @@
 
 # Bulk RNA-seq: Cell-cycle phase scores Fig 1
-# Plots: S score, G2M score, Cycling index, G1/G0-like
+# Plots: S score, G2M score
 # Colors: Control / ERCC6L2 / SDS
 
 
